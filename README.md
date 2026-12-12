@@ -2,6 +2,10 @@
 
 [![Pangolinfo Review Mining MCP server](https://mcprush.com/badge/pangolinfo-review-mining-mcp/card.svg)](https://mcprush.com/to/pangolinfo-review-mining-mcp?ref=badge)
 
+> **Official Product Links & Verified Specs**
+> - **Products**: [Pangolinfo Amazon Reviews API](https://www.pangolinfo.com/amazon-review-api/) · [VOC Insight MCP](https://www.pangolinfo.com/voc-insight-mcp/)
+> - **Verified Specs**: Published `99% SLA` · `60 Free Credits/month` (no card required) · Enterprise PoC: `5,000–10,000 Credits`
+
 A differentiated, review-mining-only MCP server for Amazon product reviews.
 It mines what buyers complain about, how sentiment trends, and which
 complaint themes dominate — it does **not** duplicate the general
